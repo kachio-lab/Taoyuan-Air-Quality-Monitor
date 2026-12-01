@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:43:44",
+  "generated_at": "2026-12-01T10:19:32",
   "pending": 445,
   "warmup_excluded": 20,
   "warmup_only": false,
@@ -79,7 +79,7 @@
   },
   "status": {
     "station": "桃園",
-    "observation_rows": 644,
+    "observation_rows": 645,
     "observation_hours": 640,
     "latest_obs_time": "2026-11-30 19:00:00",
     "latest_pm25": 21.0,
