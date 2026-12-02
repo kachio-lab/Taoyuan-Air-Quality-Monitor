@@ -33,7 +33,7 @@
         "rmse": 3.935282367404469,
         "mae": 2.7595303667198143
       },
-      "trained_at": "2026-11-02T03:13:54"
+      "trained_at": "2026-12-02T23:14:26"
     },
     "pm2.5_h3": {
       "station": "桃園",
@@ -42,32 +42,32 @@
       "model_file": "pm25_桃園_h3.joblib",
       "best_algorithm": "RandomForest",
       "feature_count": 43,
-      "train_rows": 13919,
+      "train_rows": 13928,
       "train_start": "2025-01-01 01:00:00",
-      "train_end": "2026-11-01 06:00:00",
+      "train_end": "2026-11-16 07:00:00",
       "cv": {
-        "cv_rmse": 4.8971130116659145,
-        "cv_mae": 3.7619644550460585,
-        "cv_r2": 0.5288115503728715,
+        "cv_rmse": 4.8980314766263655,
+        "cv_mae": 3.7615937661936316,
+        "cv_r2": 0.5280429239512795,
         "cv_rmse_folds": [
-          5.7589,
-          4.5036,
-          4.5855,
-          5.6023,
-          4.0353
+          5.7639,
+          4.5013,
+          4.5807,
+          5.6069,
+          4.0375
         ]
       },
       "cv_all": {
-        "HistGradientBoosting": 5.2364,
-        "RandomForest": 4.8971,
-        "Ridge": 4.9499,
-        "LightGBM": 5.3099
+        "HistGradientBoosting": 5.2867,
+        "RandomForest": 4.898,
+        "Ridge": 4.9711,
+        "LightGBM": 5.2506
       },
       "persistence_baseline": {
         "rmse": 5.539219565105338,
         "mae": 3.9620299114273267
       },
-      "trained_at": "2026-11-02T03:14:25"
+      "trained_at": "2026-12-02T23:14:54"
     },
     "ox_h1": {
       "station": "桃園",
@@ -101,41 +101,41 @@
         "rmse": 4.713108936496942,
         "mae": 3.000729329463422
       },
-      "trained_at": "2026-11-02T03:14:51"
+      "trained_at": "2026-12-02T23:15:16"
     },
     "ox_h3": {
       "station": "桃園",
       "target": "ox",
       "horizon": 3,
       "model_file": "ox_桃園_h3.joblib",
-      "best_algorithm": "LightGBM",
+      "best_algorithm": "HistGradientBoosting",
       "feature_count": 43,
-      "train_rows": 13609,
+      "train_rows": 13618,
       "train_start": "2025-01-01 01:00:00",
-      "train_end": "2026-11-01 06:00:00",
+      "train_end": "2026-11-16 07:00:00",
       "cv": {
-        "cv_rmse": 8.078181907617056,
-        "cv_mae": 5.856162792232206,
-        "cv_r2": 0.6490453973465684,
+        "cv_rmse": 8.061322840186245,
+        "cv_mae": 5.828809566452048,
+        "cv_r2": 0.6511043523373409,
         "cv_rmse_folds": [
-          10.3293,
-          9.9517,
-          5.6166,
-          6.0162,
-          8.4771
+          10.2914,
+          9.9242,
+          5.6611,
+          5.8987,
+          8.5311
         ]
       },
       "cv_all": {
-        "HistGradientBoosting": 8.1824,
-        "RandomForest": 8.1685,
-        "Ridge": 9.3452,
-        "LightGBM": 8.0782
+        "HistGradientBoosting": 8.0613,
+        "RandomForest": 8.1753,
+        "Ridge": 9.3108,
+        "LightGBM": 8.0735
       },
       "persistence_baseline": {
         "rmse": 10.402169216467701,
         "mae": 6.870668270314966
       },
-      "trained_at": "2026-11-02T03:15:17"
+      "trained_at": "2026-12-02T23:15:38"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "station": "桃園",
   "holdout_days": 45,
-  "generated_at": "2026-11-02T03:15:18",
+  "generated_at": "2026-12-02T23:15:39",
   "horizons": {
     "1": {
       "algorithm": "RandomForest",
@@ -19,17 +19,17 @@
     },
     "3": {
       "algorithm": "RandomForest",
-      "train_rows": 13523,
-      "test_rows": 396,
-      "test_start": "2026-09-17 06:00:00",
-      "test_end": "2026-11-01 06:00:00",
-      "mae": 3.2,
-      "rmse": 4.281,
-      "bias": -0.955,
-      "r2": 0.496,
-      "baseline_mae": 3.679,
-      "skill_vs_baseline_pct": 13.0,
-      "coverage_pct": 80.8
+      "train_rows": 13865,
+      "test_rows": 63,
+      "test_start": "2026-10-02 07:00:00",
+      "test_end": "2026-11-16 07:00:00",
+      "mae": 2.936,
+      "rmse": 3.589,
+      "bias": 0.716,
+      "r2": 0.096,
+      "baseline_mae": 2.69,
+      "skill_vs_baseline_pct": -9.2,
+      "coverage_pct": 81.0
     }
   }
 }
