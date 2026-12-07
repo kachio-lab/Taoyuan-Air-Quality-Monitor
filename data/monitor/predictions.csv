@@ -905,3 +905,5 @@
 2026-12-06 16:55:56,桃園,2026-12-06 16:00:00,3,2026-12-06 19:00:00,,,,True,18.7,22.0,53.25,68.0,RandomForestRegressor,HistGradientBoostingRegressor
 2026-12-07 01:56:38,桃園,2026-12-07 01:00:00,1,2026-12-07 02:00:00,,,,True,26.51,29.0,30.95,33.0,RandomForestRegressor,HistGradientBoostingRegressor
 2026-12-07 01:56:38,桃園,2026-12-07 01:00:00,3,2026-12-07 04:00:00,,,,True,21.22,29.0,27.59,33.0,RandomForestRegressor,HistGradientBoostingRegressor
+2026-12-07 08:18:49,桃園,2026-12-07 08:00:00,1,2026-12-07 09:00:00,,,,True,25.49,29.0,28.78,24.0,RandomForestRegressor,HistGradientBoostingRegressor
+2026-12-07 08:18:49,桃園,2026-12-07 08:00:00,3,2026-12-07 11:00:00,,,,True,20.69,29.0,38.95,24.0,RandomForestRegressor,HistGradientBoostingRegressor
