@@ -963,3 +963,5 @@
 2026-12-19 10:15:56,桃園,2026-12-19 10:00:00,3,2026-12-19 13:00:00,,,,True,6.34,8.0,35.21,33.0,RandomForestRegressor,HistGradientBoostingRegressor
 2026-12-19 15:59:34,桃園,2026-12-19 15:00:00,1,2026-12-19 16:00:00,,,,True,5.47,6.0,35.11,35.0,RandomForestRegressor,HistGradientBoostingRegressor
 2026-12-19 15:59:34,桃園,2026-12-19 15:00:00,3,2026-12-19 18:00:00,,,,True,5.5,6.0,35.24,35.0,RandomForestRegressor,HistGradientBoostingRegressor
+2026-12-19 22:15:56,桃園,2026-12-19 22:00:00,1,2026-12-19 23:00:00,,,,True,4.04,4.0,36.31,37.0,RandomForestRegressor,HistGradientBoostingRegressor
+2026-12-19 22:15:56,桃園,2026-12-19 22:00:00,3,2026-12-20 01:00:00,,,,True,3.64,4.0,36.18,37.0,RandomForestRegressor,HistGradientBoostingRegressor
