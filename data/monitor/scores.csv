@@ -983,3 +983,5 @@
 2026-12-21 10:14:00,桃園,2026-12-21 10:00:00,3,2026-12-21 13:00:00,,,,True,12.77,13.0,39.29,34.0,RandomForestRegressor,HistGradientBoostingRegressor,,,,,,,良好,無資料,,,,,,
 2026-12-21 17:01:27,桃園,2026-12-21 16:00:00,1,2026-12-21 17:00:00,,,,True,16.26,19.0,39.52,39.0,RandomForestRegressor,HistGradientBoostingRegressor,,,,,,,普通,無資料,,,,,,
 2026-12-21 17:01:27,桃園,2026-12-21 16:00:00,3,2026-12-21 19:00:00,,,,True,16.05,19.0,39.58,39.0,RandomForestRegressor,HistGradientBoostingRegressor,,,,,,,普通,無資料,,,,,,
+2026-12-22 03:04:44,桃園,2026-12-22 02:00:00,1,2026-12-22 03:00:00,,,,True,10.24,10.0,36.58,37.0,RandomForestRegressor,HistGradientBoostingRegressor,,,,,,,良好,無資料,,,,,,
+2026-12-22 03:04:44,桃園,2026-12-22 02:00:00,3,2026-12-22 05:00:00,,,,True,10.43,10.0,36.17,37.0,RandomForestRegressor,HistGradientBoostingRegressor,,,,,,,良好,無資料,,,,,,
