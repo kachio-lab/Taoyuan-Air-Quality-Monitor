@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T10:28:06",
-  "pending": 556,
+  "generated_at": "2026-12-23T18:14:14",
+  "pending": 558,
   "warmup_excluded": 21,
   "warmup_only": false,
   "horizons": {
@@ -79,25 +79,25 @@
   },
   "status": {
     "station": "桃園",
-    "observation_rows": 701,
-    "observation_hours": 696,
-    "latest_obs_time": "2026-12-23 10:00:00",
-    "latest_pm25": 14.0,
-    "latest_band": "良好",
-    "latest_color": "#22C55E",
-    "latest_ox": 38.0,
+    "observation_rows": 702,
+    "observation_hours": 697,
+    "latest_obs_time": "2026-12-23 18:00:00",
+    "latest_pm25": 16.0,
+    "latest_band": "普通",
+    "latest_color": "#FACC15",
+    "latest_ox": 44.0,
     "forecasts": [
       {
-        "target_time": "2026-12-23 11:00:00",
+        "target_time": "2026-12-23 19:00:00",
         "horizon_h": 1,
-        "y_pred": 14.86,
-        "band": "良好",
-        "color": "#22C55E"
+        "y_pred": 16.64,
+        "band": "普通",
+        "color": "#FACC15"
       },
       {
-        "target_time": "2026-12-23 13:00:00",
+        "target_time": "2026-12-23 21:00:00",
         "horizon_h": 3,
-        "y_pred": 13.51,
+        "y_pred": 15.25,
         "band": "良好",
         "color": "#22C55E"
       }
