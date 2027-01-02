@@ -1067,3 +1067,5 @@
 2027-01-02 01:30:59,桃園,2027-01-02 01:00:00,3,2027-01-02 04:00:00,,,,True,10.4,11.0,38.43,39.0,RandomForestRegressor,HistGradientBoostingRegressor,,,,,,,良好,無資料,,,,,,
 2027-01-02 07:46:42,桃園,2027-01-02 07:00:00,1,2027-01-02 08:00:00,,,,True,13.89,15.0,36.91,34.0,RandomForestRegressor,HistGradientBoostingRegressor,,,,,,,良好,無資料,,,,,,
 2027-01-02 07:46:42,桃園,2027-01-02 07:00:00,3,2027-01-02 10:00:00,,,,True,15.49,15.0,43.08,34.0,RandomForestRegressor,HistGradientBoostingRegressor,,,,,,,危害,無資料,,,,,,
+2027-01-02 14:33:34,桃園,2027-01-02 14:00:00,1,2027-01-02 15:00:00,,,,True,20.25,22.0,37.5,37.0,RandomForestRegressor,HistGradientBoostingRegressor,,,,,,,普通,無資料,,,,,,
+2027-01-02 14:33:34,桃園,2027-01-02 14:00:00,3,2027-01-02 17:00:00,,,,True,20.01,22.0,37.93,37.0,RandomForestRegressor,HistGradientBoostingRegressor,,,,,,,普通,無資料,,,,,,
